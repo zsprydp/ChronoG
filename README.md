@@ -1,10 +1,10 @@
-# ChronoGuard Pro - Monorepo
+# ChronoG - Monorepo
 
 ## AI-Powered Appointment Optimization SaaS Platform
 
-ChronoGuard Pro is an intelligent B2B SaaS platform that helps healthcare practices and service businesses reduce revenue loss from no-shows through advanced AI predictions and automated schedule optimization.
+ChronoG is an intelligent B2B SaaS platform that helps healthcare practices and service businesses reduce revenue loss from no-shows through advanced AI predictions and automated schedule optimization.
 
-**🔗 Repository:** https://github.com/zsprydp/chronoguard-pro
+**🔗 Repository:** https://github.com/zsprydp/ChronoG
 
 ### ✨ Key Features
 - 🤖 AI-powered no-show predictions with risk assessment
@@ -26,7 +26,7 @@ ChronoGuard Pro is an intelligent B2B SaaS platform that helps healthcare practi
 ## 🏗️ Monorepo Structure
 
 ```
-chronoguard-pro/
+ChronoG/
 ├── packages/
 │   ├── backend/          # Python FastAPI backend
 │   ├── frontend/         # Next.js React frontend
@@ -51,8 +51,8 @@ chronoguard-pro/
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/zsprydp/chronoguard-pro.git
-cd chronoguard-pro
+git clone https://github.com/zsprydp/ChronoG.git
+cd ChronoG
 ```
 
 2. **Run the startup script:**
@@ -174,7 +174,7 @@ npm run docker:up
 ### Adding New Packages
 
 1. Create new directory in `packages/`
-2. Add `package.json` with appropriate name (`@chronoguard/package-name`)
+2. Add `package.json` with appropriate name (`@chronog/package-name`)
 3. Update root `package.json` scripts if needed
 
 ### Database Management

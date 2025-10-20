@@ -1,8 +1,8 @@
 {
-  "name": "chronoguard-pro-monorepo",
+  "name": "chronog-monorepo",
   "version": "1.0.0",
   "private": true,
-  "description": "ChronoGuard Pro - AI-Powered Appointment Optimization SaaS Platform",
+  "description": "ChronoG - AI-Powered Appointment Optimization SaaS Platform",
   "workspaces": [
     "packages/*"
   ],
@@ -42,7 +42,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/zsprydp/chronoguard-pro.git"
+    "url": "https://github.com/zsprydp/ChronoG.git"
   },
   "keywords": [
     "saas",
@@ -54,6 +54,6 @@
     "nextjs",
     "monorepo"
   ],
-  "author": "ChronoGuard Pro Team",
+  "author": "ChronoG Team",
   "license": "Proprietary"
 }
